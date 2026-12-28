@@ -63,7 +63,7 @@ export function Board({
 
   return (
     <div
-      className="mx-auto flex w-full max-w-[360px] flex-col gap-2 px-1 py-1 sm:gap-2.5"
+      className="mx-auto flex w-full max-w-[280px] flex-col gap-1.5 px-1 sm:max-w-[300px]"
       role="grid"
       aria-label="Amharic Wordle game board"
     >
@@ -78,7 +78,7 @@ export function Board({
           <div
             key={rowIdx}
             role="row"
-            className={`grid gap-2 sm:gap-2.5 ${
+            className={`grid gap-1.5 ${
               isCurrent && shakeRow ? 'anim-shake' : ''
             }`}
             style={{

@@ -201,7 +201,7 @@ export function FynGeezKeyboard({
       {/* 7-Order Vowel Form Bar (+ optional 8th -wa form) */}
       {stripFamily && (
         <div
-          className="no-scrollbar mb-2.5 flex items-center gap-1 overflow-x-auto pb-0.5"
+          className="no-scrollbar mb-2 flex items-center gap-1 overflow-x-auto pb-0.5"
           aria-label={`${stripFamily.base} 7-order vowel forms`}
         >
           {stripFamily.forms.map((glyph, idx) => {
@@ -213,7 +213,7 @@ export function FynGeezKeyboard({
                 type="button"
                 disabled={disabled}
                 onClick={() => onPickOrderFidel(glyph, replaceLastOnStripTap)}
-                className="font-fidel flex min-h-[46px] min-w-[42px] flex-1 flex-col items-center justify-center rounded-[12px] border transition-transform active:scale-95 disabled:opacity-50"
+                className="font-fidel flex min-h-[40px] min-w-[40px] flex-1 flex-col items-center justify-center rounded-[11px] border transition-transform active:scale-95 disabled:opacity-50"
                 style={{
                   ...keySurfaceStyle(st),
                   borderColor: isActiveLast
@@ -225,7 +225,7 @@ export function FynGeezKeyboard({
                 }}
                 aria-label={`${glyph} (${ORDER_VOWELS[idx]})`}
               >
-                <span className="text-[1.15rem] font-semibold leading-none">
+                <span className="text-[1.08rem] font-semibold leading-none">
                   {glyph}
                 </span>
                 <span
@@ -243,11 +243,11 @@ export function FynGeezKeyboard({
               onClick={() =>
                 onPickOrderFidel(stripFamily.wa!, replaceLastOnStripTap)
               }
-              className="font-fidel flex min-h-[46px] min-w-[42px] flex-1 flex-col items-center justify-center rounded-[12px] border transition-transform active:scale-95 disabled:opacity-50"
+              className="font-fidel flex min-h-[40px] min-w-[40px] flex-1 flex-col items-center justify-center rounded-[11px] border transition-transform active:scale-95 disabled:opacity-50"
               style={keySurfaceStyle(fidelStatuses.get(stripFamily.wa))}
               aria-label={`${stripFamily.wa} (wa)`}
             >
-              <span className="text-[1.15rem] font-semibold leading-none">
+              <span className="text-[1.08rem] font-semibold leading-none">
                 {stripFamily.wa}
               </span>
               <span className="mt-0.5 font-sans text-[9px] font-semibold leading-none opacity-75">
@@ -260,11 +260,11 @@ export function FynGeezKeyboard({
 
       {/* Mode 1: Fyn Geez Phonetic QWERTY */}
       {mode === 'fyn-geez' ? (
-        <div className="flex flex-col gap-1.5">
+        <div className="flex flex-col gap-1">
           {QWERTY_ROWS.map((row, rowIdx) => (
             <div
               key={rowIdx}
-              className="flex items-center justify-center gap-1 sm:gap-1.5"
+              className="flex items-center justify-center gap-1"
             >
               {rowIdx === 2 && (
                 <button
@@ -273,7 +273,7 @@ export function FynGeezKeyboard({
                   onClick={onToggleShift}
                   aria-label="Toggle ejective shift keys"
                   aria-pressed={shiftActive}
-                  className="flex h-[48px] min-w-[42px] items-center justify-center rounded-[11px] border px-2 font-semibold transition-transform active:scale-95 disabled:opacity-50"
+                  className="flex h-[42px] min-w-[40px] items-center justify-center rounded-[10px] border px-2 font-semibold transition-transform active:scale-95 disabled:opacity-50"
                   style={
                     shiftActive
                       ? {
@@ -306,7 +306,7 @@ export function FynGeezKeyboard({
                     type="button"
                     disabled={disabled}
                     onClick={() => onPhoneticKey(charKey)}
-                    className="flex h-[48px] flex-1 flex-col items-center justify-center rounded-[11px] border transition-transform active:scale-95 disabled:opacity-50"
+                    className="flex h-[42px] flex-1 flex-col items-center justify-center rounded-[10px] border transition-transform active:scale-95 disabled:opacity-50"
                     style={{
                       ...keySurfaceStyle(status),
                       borderBottomWidth: keyDef.isVowel && !status ? '2px' : '1px',
@@ -317,7 +317,7 @@ export function FynGeezKeyboard({
                     }}
                     aria-label={`${charKey} (${fidelHint})`}
                   >
-                    <span className="font-fidel text-[0.98rem] font-semibold leading-none">
+                    <span className="font-fidel text-[0.95rem] font-semibold leading-none">
                       {fidelHint}
                     </span>
                     <span className="mt-0.5 text-[10px] font-medium leading-none opacity-70">
@@ -333,7 +333,7 @@ export function FynGeezKeyboard({
                   disabled={disabled}
                   onClick={onBackspace}
                   aria-label="Delete last Fidel"
-                  className="flex h-[48px] min-w-[44px] items-center justify-center rounded-[11px] border px-2 transition-transform active:scale-95 disabled:opacity-50"
+                  className="flex h-[42px] min-w-[42px] items-center justify-center rounded-[10px] border px-2 transition-transform active:scale-95 disabled:opacity-50"
                   style={{
                     backgroundColor: 'var(--surface)',
                     color: 'var(--ink)',
