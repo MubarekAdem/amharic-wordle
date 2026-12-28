@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ቃል ጨዋታ · Amharic Wordle
+
+A clean, Soft Editorial **Amharic Wordle** built with **Next.js (App Router + TypeScript + Tailwind CSS)** featuring a built-in **Fyn Geez-style phonetic & 7-order Fidel keyboard**.
+
+## Features
+
+- **Authentic Fidel Syllabic Wordle** — Guess everyday **3-, 4-, or 5-Fidel** Amharic words in 6 tries.
+- **Built-in Fyn Geez Phonetic Keyboard** — Type phonetically (`s e → ሰ`, `l a → ላ`, `m → ም`, `s h → ሽ`, `n y → ኝ`, `b u a → ቧ`) on either the on-screen keyboard or your physical desktop keyboard.
+- **Live 7-Order Vowel Bar** — Transform the active Fidel in place across all 7 orders (`ግዕዝ, ካዕብ, ሣልስ, ራብዕ, ኃምስ, ሳድስ, ሳብዕ` + `-wa` forms), each colored with its exact Wordle clue.
+- **ፊደል Grid Mode** — One-tap toggle to a full 28-family Amharic syllable keyboard (with optional `ሐ ሠ ኀ ዐ ፀ ኸ` homophone families).
+- **Daily (`የዕለቱ`) & Practice (`ልምምድ`) Modes** — Daily puzzles roll over at midnight **Addis Ababa (`Africa/Addis_Ababa`)** time.
+- **Amharic-Aware Matching Rules**:
+  - Optional **ሞክሼ ቀላል (Easy Homophones)** treating `ሀ/ሐ/ኀ`, `ሰ/ሠ`, `አ/ዐ`, and `ጸ/ፀ` as equivalent.
+  - Optional **ቤተሰብ ፍንጭ (Family Hint)** dot marking absent tiles whose base consonant family appears in the target word.
+- **Stats, Streaks & Share** — Saved locally with `localStorage`, complete with guess distribution chart, English meanings & transliterations after each round, and emoji share grid.
+- **Soft Editorial Design** — Warm parchment light mode (`#FAF8F2`), charcoal-pine dark mode (`#161A18`), evergreen exact matches (`#304F3B`), amber wrong-position hints (`#B86B1D`), and `Noto Sans Ethiopic` + `DM Sans` + `Source Serif 4`.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `npm run dev` — Start development server
+- `npm run build` — Production build
+- `npm run lint` — ESLint checks
